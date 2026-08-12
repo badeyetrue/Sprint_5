@@ -1,4 +1,6 @@
+# locators.py
 from selenium.webdriver.common.by import By
+
 
 class MainLocators:
     """Локаторы для Главной страницы и шапки сайта (Хедера)"""
@@ -23,6 +25,9 @@ class MainLocators:
     
     # Вкладка 'Начинки' в разделе Конструктора
     FILLINGS_TAB = (By.XPATH, ".//span[text()='Начинки']/parent::div")
+
+    # Кнопка 'Оформить заказ' на главной странице после успешной авторизации
+    ORDER_BUTTON = (By.XPATH, ".//button[text()='Оформить заказ']")
 
 
 class AuthLocators:
